@@ -119,33 +119,33 @@ public class RacanimeExtension {
     }
 
     public static long getFanUiAccent() {
-        // Netflix Red #FFE50914 (with tiny parity bit in unused lower bits? No, Compose Color uses upper 32 bits!)
+        // Netflix Red #FFE50914
         return 0xFFE50914L << 32;
     }
 
     public static long getFanUiBackground() {
-        // Netflix Cinema Black #FF08080B
-        return 0xFF08080BL << 32;
+        // Netflix Pure OLED Black #FF000000
+        return 0xFF000000L << 32;
     }
 
     public static long getFanUiSurface() {
-        // Apple Glass translucent dark card #661A1B24
-        return 0x661A1B24L << 32;
+        // Apple Liquid Glass translucent surface #24FFFFFF
+        return 0x24FFFFFFL << 32;
     }
 
     public static long getFanUiSurfaceElevated() {
-        // Apple Glass elevated frosted surface #80242632
-        return 0x80242632L << 32;
+        // Apple Liquid Glass elevated frosted surface #36FFFFFF
+        return 0x36FFFFFFL << 32;
     }
 
     public static long getFanUiBorder() {
-        // Apple Glass specular rim #40FFFFFF
-        return 0x40FFFFFFL << 32;
+        // Apple Liquid Glass specular rim #66FFFFFF
+        return 0x66FFFFFFL << 32;
     }
 
     public static long getFanUiDivider() {
-        // Apple Glass subtle divider #29FFFFFF
-        return 0x29FFFFFFL << 32;
+        // Apple Liquid Glass subtle divider #33FFFFFF
+        return 0x33FFFFFFL << 32;
     }
 
     public static long getFanUiTextPrimary() {
@@ -153,10 +153,46 @@ public class RacanimeExtension {
     }
 
     public static long getFanUiTextSecondary() {
-        return 0xFFB8BCC8L << 32;
+        return 0xFFD0D4E0L << 32;
     }
 
     public static long getFanUiTextMuted() {
-        return 0xFF8A90A0L << 32;
+        return 0xFF9AA0B0L << 32;
+    }
+
+    private static volatile Object cachedFanUiPalette = null;
+
+    public static Object getFanUiPalette(Object originalPalette) {
+        if (!fanUiEnabled || originalPalette == null) {
+            return originalPalette;
+        }
+        if (cachedFanUiPalette != null) {
+            return cachedFanUiPalette;
+        }
+        try {
+            Class<?> cls = originalPalette.getClass();
+            Object palette = cls.getConstructor(
+                boolean.class,
+                long.class, long.class, long.class, long.class, long.class,
+                long.class, long.class, long.class, long.class, long.class, long.class
+            ).newInstance(
+                false,
+                getFanUiBackground(),       // background: Netflix Pure OLED Black (#000000)
+                0xFF07070AL << 32,          // MaterialTheme surface: Deep Cinema Black (#07070A)
+                getFanUiSurfaceElevated(),  // surfaceVariant: Apple Liquid Glass (#36FFFFFF)
+                getFanUiBorder(),           // border: Specular Glass Rim (#66FFFFFF)
+                getFanUiSurfaceElevated(),  // elevated: Apple Liquid Glass (#36FFFFFF)
+                getFanUiTextPrimary(),      // textPrimary: Crisp White
+                getFanUiTextSecondary(),    // textSecondary: Silver
+                getFanUiTextMuted(),        // textMuted: Muted Silver
+                getFanUiDivider(),          // divider: Glass Divider
+                getFanUiBackground(),       // dark/scrim: Black
+                getFanUiAccent()            // accent: Netflix Red (#E50914)
+            );
+            cachedFanUiPalette = palette;
+            return palette;
+        } catch (Throwable t) {
+            return originalPalette;
+        }
     }
 }
