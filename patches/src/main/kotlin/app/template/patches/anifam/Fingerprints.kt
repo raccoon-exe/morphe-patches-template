@@ -118,3 +118,25 @@ object AppOnCreateFingerprint : Fingerprint(
     returnType = "V",
     parameters = emptyList()
 )
+
+object PlayerUiStateToStringFingerprint : Fingerprint(
+    accessFlags = listOf(AccessFlags.PUBLIC, AccessFlags.FINAL),
+    name = "toString",
+    returnType = "Ljava/lang/String;",
+    parameters = emptyList(),
+    filters = listOf(
+        string("PlayerUiState(episodeId=")
+    )
+)
+
+object PlayerViewModelPlaySourceFingerprint : Fingerprint(
+    accessFlags = listOf(AccessFlags.PUBLIC, AccessFlags.FINAL),
+    returnType = "V",
+    parameters = listOf("Lnet/anifam/app/core/network/dto/PlaybackSourceDto;", "Z")
+)
+
+object ExoControllerMatchTrackFingerprint : Fingerprint(
+    accessFlags = listOf(AccessFlags.PUBLIC, AccessFlags.STATIC, AccessFlags.FINAL),
+    returnType = "Ljava/lang/Integer;",
+    parameters = listOf("L", "Ljava/util/ArrayList;", "Ljava/lang/String;")
+)

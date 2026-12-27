@@ -105,6 +105,40 @@
       "options": []
     },
     {
+      "name": "Fix Sub/Dub audio & subtitles",
+      "description": "Automatically selects Japanese audio + English subtitles for Sub, and English audio + subtitles Off for Dub on multi-audio streams (while keeping manual subtitle selection available).",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "net.anifam.app",
+          "name": "AniFam",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#E50914",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "0.2.20",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Rebrand to racanime",
       "description": "Rebrands the app name, removes AniFam branding from UI strings, and replaces the header logo with racanime.",
       "default": true,
