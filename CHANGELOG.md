@@ -1,3 +1,9 @@
+## [1.1.0](https://github.com/raccoon-exe/morphe-patches-template/compare/v1.0.0...v1.1.0) (2026-12-27)
+
+### ✨ New Features
+
+* add full ad removal, racanime rebrand, updater disable, and telemetry disable patches ([1d45cc7](https://github.com/raccoon-exe/morphe-patches-template/commit/1d45cc7a50f1b1ebe2f15353301b6bbe1f897fa0))
+
 ## 1.0.0 (2026-12-27)
 
 ### ✨ New Features
