@@ -249,40 +249,6 @@
         }
       ],
       "options": []
-    },
-    {
-      "name": "fanui",
-      "description": "Adds a Settings toggle to switch the entire UI to a Netflix + Apple Glass design.",
-      "default": false,
-      "category": null,
-      "compatiblePackages": [
-        {
-          "packageName": "net.anifam.app",
-          "name": "AniFam",
-          "description": null,
-          "apkFileType": "APK",
-          "appIconColor": "#E50914",
-          "signatures": null,
-          "formFactor": "MOBILE",
-          "targets": [
-            {
-              "version": "0.2.20",
-              "versionCodes": null,
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": null,
-              "versionCodes": null,
-              "isExperimental": true,
-              "minSdk": null,
-              "description": null
-            }
-          ]
-        }
-      ],
-      "options": []
     }
   ]
 }
