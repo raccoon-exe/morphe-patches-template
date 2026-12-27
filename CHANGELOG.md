@@ -1,3 +1,9 @@
+## [1.2.1](https://github.com/raccoon-exe/morphe-patches-template/compare/v1.2.0...v1.2.1) (2026-12-27)
+
+### 🐛 Bug Fixes
+
+* **fanui:** use deep cinema black MaterialTheme surface with frosted Apple Glass cards ([80076d5](https://github.com/raccoon-exe/morphe-patches-template/commit/80076d5fb0986dcbbf13796648ab9b24e4e0a876))
+
 ## [1.2.0](https://github.com/raccoon-exe/morphe-patches-template/compare/v1.1.0...v1.2.0) (2026-12-27)
 
 ### ✨ New Features
