@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.1.0** (`main`) · **5 patches** across **1 app** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.2.0** (`main`) · **8 patches** across **1 app** · back to [README](README.md)
 
 ---
 
@@ -13,7 +13,10 @@
 | **Bypass daily ad gate** | Bypasses the once-a-day Support AniFam ad requirement. |
 | **Disable in-app updater** | Disables update banners and forced update prompts that fail on re-signed patched APKs. |
 | **Disable telemetry** | Disables Firebase Analytics initialization and event logging. |
-| **Rebrand to racanime** | Rebrands the app name, UI strings, and header logo to racanime.<br><sub>Options: App name</sub> |
+| **Rebrand to racanime** | Rebrands the app name, removes AniFam branding from UI strings, and replaces the header logo with racanime.<br><sub>Options: App name</sub> |
+| **Remove Community tab** | Removes the Community tab from the bottom navigation bar. |
+| **Remove ZRC &amp; Benefits** | Removes 'How to earn ZRC', ZRC points/ranks, and the 'Your benefits' section while keeping sign-in and sign-up intact. |
 | **Remove all ads** | Disables app-open, interstitial, native, and preroll ads. |
+| **fanui** | Adds a Settings toggle to switch the entire UI to a Netflix + Apple Glass design. |
 
 ---

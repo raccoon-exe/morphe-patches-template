@@ -1,3 +1,9 @@
+## [1.2.0](https://github.com/raccoon-exe/morphe-patches-template/compare/v1.1.0...v1.2.0) (2026-12-27)
+
+### ✨ New Features
+
+* remove Community/ZRC/Benefits, full racanime rebrand, and add optional fanui Netflix+Apple Glass UI patch ([92505b8](https://github.com/raccoon-exe/morphe-patches-template/commit/92505b8100bee4efbb1795d052b2d6e4572271f9))
+
 ## [1.1.0](https://github.com/raccoon-exe/morphe-patches-template/compare/v1.0.0...v1.1.0) (2026-12-27)
 
 ### ✨ New Features

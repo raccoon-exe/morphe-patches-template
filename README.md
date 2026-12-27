@@ -19,11 +19,11 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.1.0](https://github.com/raccoon-exe/morphe-patches-template/releases/tag/v1.1.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**5 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.2.0](https://github.com/raccoon-exe/morphe-patches-template/releases/tag/v1.2.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**8 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
-| 1 | [**AniFam**](PATCHES.md#anifam-netanifamapp) | 5 | `0.2.20` | [`net.anifam.app`](https://play.google.com/store/apps/details?id=net.anifam.app) |
+| 1 | [**AniFam**](PATCHES.md#anifam-netanifamapp) | 8 | `0.2.20` | [`net.anifam.app`](https://play.google.com/store/apps/details?id=net.anifam.app) |
 <!-- PATCHES_END -->
 
 ### 🛠️ Building locally
