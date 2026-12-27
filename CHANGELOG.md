@@ -1,3 +1,9 @@
+## [1.2.2](https://github.com/raccoon-exe/morphe-patches-template/compare/v1.2.1...v1.2.2) (2026-12-27)
+
+### 🐛 Bug Fixes
+
+* remove fanui and add Fix Sub/Dub audio & subtitles ([f189a75](https://github.com/raccoon-exe/morphe-patches-template/commit/f189a752d2ce2bcf032cf12656bf923a09092a91))
+
 ## [1.2.1](https://github.com/raccoon-exe/morphe-patches-template/compare/v1.2.0...v1.2.1) (2026-12-27)
 
 ### 🐛 Bug Fixes
